@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tennis Score Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🎾 Tennis Score Tracker</h1>
+    </header>
+
+    <section id="setup-screen" class="screen">
+      <form id="setup-form">
+        <label>
+          Player 1 name
+          <input type="text" id="player1-name" placeholder="Player 1" maxlength="20">
+        </label>
+        <label>
+          Player 2 name
+          <input type="text" id="player2-name" placeholder="Player 2" maxlength="20">
+        </label>
+        <fieldset>
+          <legend>Match format</legend>
+          <label class="radio">
+            <input type="radio" name="format" value="3" checked>
+            Best of 3 sets
+          </label>
+          <label class="radio">
+            <input type="radio" name="format" value="5">
+            Best of 5 sets
+          </label>
+        </fieldset>
+        <button type="submit" class="primary">Start Match</button>
+      </form>
+    </section>
+
+    <section id="match-screen" class="screen hidden">
+      <div class="scoreboard">
+        <table id="score-table">
+          <thead>
+            <tr>
+              <th class="name-col"></th>
+              <th id="sets-header" colspan="0">Sets</th>
+              <th>Current Game</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="player1-row" class="player-row">
+              <td class="name-col" id="player1-label"></td>
+            </tr>
+            <tr id="player2-row" class="player-row">
+              <td class="name-col" id="player2-label"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="status-banner" class="status-banner hidden"></div>
+
+      <div class="controls">
+        <button id="point-player1" class="point-btn">Point: <span id="point-player1-name"></span></button>
+        <button id="point-player2" class="point-btn">Point: <span id="point-player2-name"></span></button>
+      </div>
+
+      <div class="secondary-controls">
+        <button id="undo-btn" class="secondary" disabled>Undo</button>
+        <button id="new-match-btn" class="secondary">New Match</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
