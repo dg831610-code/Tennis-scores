@@ -262,3 +262,159 @@ button.secondary:disabled {
     padding: 1.1rem 0.4rem;
   }
 }
+
+/* Per-player pad: a big Point button with how-it-ended buttons under it */
+.player-pad {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.shot-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+}
+
+.shot-btn {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.55rem 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.shot-btn:hover:not(:disabled) {
+  background: #eef2ec;
+}
+
+.shot-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 0.8rem;
+}
+
+.hint {
+  font-size: 0.82rem;
+  text-align: center;
+  margin: 0 0 1rem;
+}
+
+.secondary-controls {
+  flex-wrap: wrap;
+}
+
+.share-note {
+  text-align: center;
+  font-size: 0.85rem;
+  margin: 0.6rem 0 0;
+}
+
+.share-note.hidden,
+#history-empty.hidden {
+  display: none;
+}
+
+/* Stats */
+.stats-panel {
+  margin-top: 1.25rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+}
+
+.stats-panel summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.7rem;
+  font-size: 0.9rem;
+}
+
+.stats-table th,
+.stats-table td {
+  padding: 0.35rem 0.3rem;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.stats-table .stat-label {
+  text-align: left;
+  color: var(--muted);
+}
+
+.set-score sup {
+  font-size: 0.65em;
+  margin-left: 1px;
+}
+
+/* History */
+button.wide {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.history-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+.history-head h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.history-item details {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem;
+}
+
+.history-item summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  align-items: baseline;
+}
+
+.history-result {
+  font-weight: 600;
+}
+
+.history-actions {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.7rem;
+}
+
+button.secondary.danger {
+  color: #b42318;
+}
